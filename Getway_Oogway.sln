@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11312.210
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Getway_Oogway", "Getway\Getway_Oogway.csproj", "{A39E64A8-1961-44AA-9901-AB9D9B617F39}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csproj", "{57508EEC-96DD-4AE5-87A7-66935531C99B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Persistence", "Persistence\Persistence.csproj", "{D1DB3D73-1F96-4DCD-BB2C-39C74D911F68}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A39E64A8-1961-44AA-9901-AB9D9B617F39}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A39E64A8-1961-44AA-9901-AB9D9B617F39}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A39E64A8-1961-44AA-9901-AB9D9B617F39}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A39E64A8-1961-44AA-9901-AB9D9B617F39}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57508EEC-96DD-4AE5-87A7-66935531C99B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57508EEC-96DD-4AE5-87A7-66935531C99B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57508EEC-96DD-4AE5-87A7-66935531C99B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57508EEC-96DD-4AE5-87A7-66935531C99B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D1DB3D73-1F96-4DCD-BB2C-39C74D911F68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1DB3D73-1F96-4DCD-BB2C-39C74D911F68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1DB3D73-1F96-4DCD-BB2C-39C74D911F68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1DB3D73-1F96-4DCD-BB2C-39C74D911F68}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {01A8EBB1-4A55-4319-93FC-244B1029E6AB}
+	EndGlobalSection
+EndGlobal
